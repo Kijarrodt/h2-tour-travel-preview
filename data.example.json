@@ -1,0 +1,224 @@
+{
+  "settings": {
+    "whatsapp": "",
+    "heroPhoto": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1400&q=80&auto=format&fit=crop",
+    "aboutPhoto": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1400&q=80&auto=format&fit=crop"
+  },
+  "packages": [
+    {
+      "id": 1,
+      "name": "Open Trip Bandung Sehari: Kawah Putih & Ranca Upas",
+      "category": "Open Trip",
+      "price": 350000,
+      "unit": "orang",
+      "duration": "1 hari",
+      "route": "Bandung – Ciwidey – Kawah Putih – Ranca Upas – Situ Patenggang",
+      "photo": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Berangkat bareng rombongan kecil ke selatan Bandung: danau kawah berwarna toska, penangkaran rusa, dan danau tenang di tengah kebun teh.",
+      "includes": [
+        "Transport AC dari titik kumpul Bandung",
+        "Tiket masuk Kawah Putih & Ranca Upas",
+        "Driver sekaligus pemandu perjalanan",
+        "Air mineral"
+      ],
+      "excludes": [
+        "Makan siang",
+        "Pengeluaran pribadi",
+        "Asuransi perjalanan"
+      ],
+      "terms": "Berangkat setiap Sabtu–Minggu, minimal 6 peserta. DP 30% untuk mengamankan kursi, pelunasan H-1."
+    },
+    {
+      "id": 2,
+      "name": "Open Trip Lembang: Tangkuban Perahu & Kebun Teh",
+      "category": "Open Trip",
+      "price": 300000,
+      "unit": "orang",
+      "duration": "1 hari",
+      "route": "Bandung – Lembang – Tangkuban Perahu – Kebun Teh Sukawana – Floating Market",
+      "photo": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Udara sejuk Lembang dalam sehari: kawah gunung berapi, hamparan kebun teh, dan kuliner di pasar terapung.",
+      "includes": [
+        "Transport AC dari titik kumpul Bandung",
+        "Tiket masuk Tangkuban Perahu",
+        "Driver sekaligus pemandu perjalanan",
+        "Air mineral"
+      ],
+      "excludes": [
+        "Tiket Floating Market",
+        "Makan & jajan pribadi"
+      ],
+      "terms": "Berangkat setiap akhir pekan, minimal 6 peserta. DP 30%, pelunasan H-1."
+    },
+    {
+      "id": 3,
+      "name": "Private Trip Bandung 2 Hari 1 Malam",
+      "category": "Private Trip",
+      "price": 1450000,
+      "unit": "orang",
+      "duration": "2 hari 1 malam",
+      "route": "Bandung kota – Lembang – Ciwidey (itinerary fleksibel)",
+      "photo": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Jelajah Bandung tanpa buru-buru bersama keluarga atau pasangan, rute disusun mengikuti minat Anda.",
+      "includes": [
+        "Mobil pribadi + driver 2 hari",
+        "Hotel bintang 3 (1 malam, sekamar berdua)",
+        "Tiket masuk destinasi utama",
+        "Sarapan hotel"
+      ],
+      "excludes": [
+        "Makan siang & malam",
+        "Tiket wahana tambahan"
+      ],
+      "terms": "Harga per orang minimal 2 peserta. DP 30%, pelunasan H-3."
+    },
+    {
+      "id": 4,
+      "name": "Private Trip Pangandaran 3 Hari 2 Malam",
+      "category": "Private Trip",
+      "price": 2350000,
+      "unit": "orang",
+      "duration": "3 hari 2 malam",
+      "route": "Bandung – Pangandaran – Green Canyon – Pantai Batu Karas",
+      "photo": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Pantai selatan Jawa Barat: body rafting Green Canyon, matahari terbenam Batu Karas, dan seafood segar.",
+      "includes": [
+        "Mobil pribadi + driver 3 hari",
+        "Hotel 2 malam sekamar berdua",
+        "Perahu Green Canyon",
+        "Sarapan hotel"
+      ],
+      "excludes": [
+        "Makan siang & malam",
+        "Sewa papan selancar"
+      ],
+      "terms": "Harga per orang minimal 2 peserta. DP 30%, pelunasan H-3."
+    },
+    {
+      "id": 5,
+      "name": "Custom Trip Jawa Barat — Rute Sesuai Keinginan",
+      "category": "Custom Trip",
+      "price": 500000,
+      "unit": "orang",
+      "duration": "Fleksibel",
+      "route": "Ditentukan bersama: Bandung, Bogor, Garut, Sukabumi, Cirebon, dll.",
+      "photo": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Punya daftar destinasi sendiri? Kami susunkan rute, transport, dan estimasi biayanya. Harga mulai dari, menyesuaikan rute dan jumlah peserta.",
+      "includes": [
+        "Konsultasi & penyusunan itinerary",
+        "Mobil + driver sesuai rute",
+        "Estimasi biaya transparan di awal"
+      ],
+      "excludes": [
+        "Tiket masuk & hotel (sesuai kesepakatan)"
+      ],
+      "terms": "Kirim daftar destinasi via WhatsApp, estimasi dikirim maksimal 1x24 jam."
+    },
+    {
+      "id": 6,
+      "name": "Sewa Mobil + Driver — Dalam Kota Bandung",
+      "category": "Sewa Mobil + Driver",
+      "price": 550000,
+      "unit": "mobil/hari",
+      "duration": "12 jam",
+      "route": "Dalam kota Bandung & sekitarnya",
+      "photo": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Mobil keluarga bersih ber-AC dengan driver berpengalaman untuk keliling Bandung, acara keluarga, atau kunjungan kerja.",
+      "includes": [
+        "Mobil AC (kapasitas 6 penumpang)",
+        "Driver",
+        "BBM dalam kota"
+      ],
+      "excludes": [
+        "Tol & parkir",
+        "Makan driver",
+        "Overtime di luar 12 jam"
+      ],
+      "terms": "Pemesanan minimal H-1. Overtime dikenakan per jam, dikonfirmasi di awal."
+    },
+    {
+      "id": 7,
+      "name": "Sewa Mobil + Driver — Luar Kota / Antar Provinsi",
+      "category": "Sewa Mobil + Driver",
+      "price": 850000,
+      "unit": "mobil/hari",
+      "duration": "Full day",
+      "route": "Bandung ke kota tujuan di Jawa Barat & sekitarnya",
+      "photo": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Perjalanan luar kota nyaman tanpa lelah menyetir, cocok untuk mudik, wisata keluarga, dan keperluan dinas.",
+      "includes": [
+        "Mobil AC (kapasitas 6 penumpang)",
+        "Driver"
+      ],
+      "excludes": [
+        "BBM, tol & parkir",
+        "Penginapan & makan driver bila menginap"
+      ],
+      "terms": "Harga menyesuaikan kota tujuan dan lama sewa, dikonfirmasi via WhatsApp."
+    },
+    {
+      "id": 8,
+      "name": "Antar-Jemput Bandara Kertajati (BIJB)",
+      "category": "Antar-Jemput Bandara",
+      "price": 450000,
+      "unit": "mobil/trip",
+      "duration": "Sekali jalan",
+      "route": "Bandung ⇄ Bandara Internasional Jawa Barat Kertajati",
+      "photo": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Antar atau jemput tepat waktu ke Kertajati dengan driver yang memantau jadwal penerbangan Anda.",
+      "includes": [
+        "Mobil AC + driver",
+        "BBM & tol",
+        "Menunggu hingga 60 menit setelah mendarat"
+      ],
+      "excludes": [
+        "Parkir bandara di luar 60 menit pertama"
+      ],
+      "terms": "Kirim nomor penerbangan saat pemesanan agar jadwal dipantau."
+    },
+    {
+      "id": 9,
+      "name": "Antar-Jemput Bandara Soekarno-Hatta",
+      "category": "Antar-Jemput Bandara",
+      "price": 950000,
+      "unit": "mobil/trip",
+      "duration": "Sekali jalan",
+      "route": "Bandung ⇄ Bandara Soekarno-Hatta, Tangerang",
+      "photo": "https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Perjalanan Bandung–Soetta tanpa ribet ganti kendaraan, berangkat sesuai jadwal penerbangan Anda.",
+      "includes": [
+        "Mobil AC + driver",
+        "BBM & tol",
+        "Menunggu hingga 60 menit setelah mendarat"
+      ],
+      "excludes": [
+        "Parkir bandara di luar 60 menit pertama"
+      ],
+      "terms": "Kirim nomor penerbangan saat pemesanan. Berangkat 5–6 jam sebelum jadwal terbang disarankan."
+    },
+    {
+      "id": 10,
+      "name": "Open Trip Garut: Papandayan & Situ Bagendit",
+      "category": "Open Trip",
+      "price": 425000,
+      "unit": "orang",
+      "duration": "1 hari",
+      "route": "Bandung – Garut – Kawah Papandayan – Situ Bagendit – oleh-oleh dodol",
+      "photo": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1400&q=80&auto=format&fit=crop",
+      "desc": "Hutan mati dan kawah belerang Papandayan, lalu santai di danau Situ Bagendit dan berburu oleh-oleh khas Garut.",
+      "includes": [
+        "Transport AC dari titik kumpul Bandung",
+        "Tiket masuk Papandayan & Situ Bagendit",
+        "Driver sekaligus pemandu perjalanan",
+        "Air mineral"
+      ],
+      "excludes": [
+        "Makan siang",
+        "Oleh-oleh pribadi"
+      ],
+      "terms": "Berangkat setiap akhir pekan, minimal 6 peserta. DP 30%, pelunasan H-1."
+    }
+  ],
+  "photos": {},
+  "admin": null
+}
